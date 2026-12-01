@@ -544,7 +544,7 @@ function budgetFor(p: Puzzle): number {
   const cells = p.width * p.height;
   if (cells <= 900) return Number(process.env.NONO_BUDGET_SMALL ?? '20000');
   if (cells <= 2500) return Number(process.env.NONO_BUDGET_MED ?? '200000');
-  return Number(process.env.NONO_BUDGET_BIG ?? '150000');
+  return Number(process.env.NONO_BUDGET_BIG ?? '100000');
 }
 for (const id of readdirSync(I).sort()) {
   const puzzle = readPuzzle(readFileSync(join(I, id, 'puzzle.txt'), 'utf8'));
